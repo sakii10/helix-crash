@@ -24,6 +24,3 @@ https://github.com/user-attachments/assets/6b693134-8d67-4fc6-9a1e-771814582bc6
 |----------|------------------------|---------------------|
 | PC       | Move the mouse left/right | Rotate the column |
 | Android  | Swipe left/right       | Rotate the column   |
-
-
-Engine: Unity · Language: C# · Genre: Hyper-casual Arcade · Platforms: PC, Android
